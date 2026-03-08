@@ -2,7 +2,7 @@
 
 My name is <b>Thien Nguyen</b>, I'm a developer, interested in all things Java, Kotlin, Jetpack Compose.
 
-📫  I can be reached at [hi@thienng23.site](mailto:thiennh.me@gmail.com)
+📫  I can be reached at [thiennh.me@gmail.com](mailto:thiennh.me@gmail.com)
 <!--
 **th13nnh/th13nnh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
